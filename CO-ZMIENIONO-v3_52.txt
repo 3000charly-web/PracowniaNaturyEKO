@@ -1,0 +1,8 @@
+v3.52 (28.11.2026) — 4 pełne kategorie (2x2), naturalne zdjęcia i poprawka składu Zakwasu buraczanego:
+- Sklep na stronie głównej (index.html + styles.css): połączono 6 kategorii w 4 pełne kategorie w układzie 2x2 (Fermenty i zakwasy, Naturalna pielęgnacja, Herbatki i mieszanki ziołowe, Syropy, nalewki i ekstrakty).
+- Nowe naturalne zdjęcia kategorii (img/kategorie/*.webp): wygenerowano 4 spójne ujęcia domowej pracowni z dopasowanymi butelkami ze sklepu i skonwertowano do lekkich plików WebP (60–101 KB).
+- syropy.html: połączono z nalewkami i ekstraktem Odrobaczanie (5 dostępnych na górze + 3 sezonowe na dole).
+- herbatki.html: dodano 4 niedostępne susze (topinambur, mniszek, rumianek, piołun) na sam dół kategorii.
+- nalewki.html i ziola.html: przekierowania (noindex + meta refresh) do syropy.html i herbatki.html; zaktualizowano sitemap.xml.
+- produkty.js: poprawiono skład Zakwasu buraczanego na "Buraki, woda, sól, ziele angielskie, liście laurowe, czosnek." (bez cukru).
+- Worker v2.22 pozostaje bez zmian.

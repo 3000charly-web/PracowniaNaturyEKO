@@ -2,7 +2,7 @@ window.PRODUCTS = {
   "zakwas-buraczany": {
     "nazwa": "Zakwas buraczany",
     "opis": "Naturalnie fermentowany napój z buraków, przygotowywany metodą tradycyjną.",
-    "sklad": "Buraki, woda, cukier.",
+    "sklad": "Buraki, woda, sól, ziele angielskie, liście laurowe, czosnek.",
     "sposob": "Dawka: Pij od 50 do 250 ml dziennie dla dorosłych (zacznij od 1 małej łyżeczki, aby przyzwyczaić brzuch). Rano na czczo lub przed posiłkiem, jeśli nie masz bólu żołądka.",
     "zastosowanie": "Produkt spożywczy do codziennego urozmaicenia diety.",
     "dodatkowe": "Zakwas przygotowujemy na świeżo, w małych partiach. Proces fermentacji trwa około 14 dni, dlatego w przypadku wyczerpania aktualnej partii czas realizacji zamówienia może wydłużyć się o kilka dni.",

@@ -19,15 +19,6 @@ window.PRODUCTS = {
     "cena": "120 g – 12 zł",
     "dostepnosc": "Dostępny"
   },
-  "zestaw-herbatek": {
-    "nazwa": "Zestaw herbatek – 5 sztuk",
-    "opis": "Zestaw pięciu naszych herbatek ziołowych w jednej paczce: herbata na przeziębienie i kaszel, herbatka Zdrowa Wątroba, herbata z aksamitki, herbata z melisy i herbata z mięty pieprzowej.",
-    "sklad": "Herbata na przeziębienie i kaszel (80–90 g), Herbatka Zdrowa Wątroba (80–90 g), herbata z aksamitki (40–50 g), herbata z melisy (50 g), herbata z mięty pieprzowej (50 g).",
-    "zastosowanie": "Produkt spożywczy.",
-    "dodatkowe": "Pięć opakowań w jednej paczce. Osobno kosztowałyby razem 78 zł. Przechowywać w suchym i zacienionym miejscu, w szczelnym opakowaniu.",
-    "cena": "70 zł / zestaw",
-    "dostepnosc": "Dostępny"
-  },
   "herbata-przeziebienie-kaszel": {
     "nazwa": "Herbata na przeziębienie i kaszel",
     "opis": "Autorska, ręcznie komponowana mieszanka siedmiu tradycyjnych surowców zielarskich o ciepłym, ziołowo-kwiatowym aromacie, przygotowywana w niewielkich partiach na sezon jesienno-zimowy i okresy osłabienia.",
@@ -35,7 +26,7 @@ window.PRODUCTS = {
     "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody i parzyć pod przykryciem przez 10–15 minut, następnie przecedzić.",
     "zastosowanie": "W tradycyjnym zielarstwie pędy sosny, tymianek, miodunka i grindelia są cenione jako wsparcie dróg oddechowych, gardła oraz naturalnego odkrztuszania, natomiast kwiat malwy, lipy i korzeń lukrecji łagodnie powlekają gardło i przynoszą ulgę w chłodniejsze dni.",
     "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–40 kubków naparu). Produkt naturalny, bez sztucznych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "80–90 g – 20 zł",
+    "cena": "80–90 g – 25 zł",
     "dostepnosc": "Dostępny"
   },
   "herbatka-odpornosc-rozgrzanie": {
@@ -45,7 +36,7 @@ window.PRODUCTS = {
     "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody i parzyć pod przykryciem około 10–15 minut, następnie przecedzić.",
     "zastosowanie": "Tradycyjna mieszanka wspierająca naturalną odporność i rozgrzanie organizmu w okresie jesienno-zimowym. Dzika róża, czarny bez i kwiat lipy od pokoleń stosowane są w domowej profilaktyce chłodnych miesięcy, a imbir z goździkami nadają naparowi przyjemny, korzenny charakter.",
     "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–40 kubków naparu). Produkt naturalny, bez sztucznych aromatów. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "80–90 g – 20 zł",
+    "cena": "80–90 g – 25 zł",
     "dostepnosc": "Dostępny"
   },
   "enzymy-bolotowa": {
@@ -195,7 +186,7 @@ window.PRODUCTS = {
     "zastosowanie": "Surowiec zielarski.",
     "dodatkowe": "Opakowanie 80 g. Przechowywać w suchym i zacienionym miejscu.",
     "cena": "80 g – 15 zł",
-    "dostepnosc": "Dostępny"
+    "dostepnosc": "Niedostępny"
   },
   "odrobaczanie-mieszanka-ziolowa": {
     "nazwa": "Odrobaczanie – mieszanka ziołowa",
@@ -214,7 +205,7 @@ window.PRODUCTS = {
     "zastosowanie": "Surowiec zielarski.",
     "dodatkowe": "Opakowanie 80 g. Przechowywać w suchym i zacienionym miejscu.",
     "cena": "80 g – 15 zł",
-    "dostepnosc": "Dostępny"
+    "dostepnosc": "Niedostępny"
   },
   "suszony-rumianek": {
     "nazwa": "Suszony rumianek",
@@ -224,7 +215,7 @@ window.PRODUCTS = {
     "zastosowanie": "Surowiec zielarski do przygotowania naparów i własnych kompozycji ziołowych.",
     "dodatkowe": "Opakowanie 50 g. Przechowywać w suchym i zacienionym miejscu.",
     "cena": "50 g – 12 zł",
-    "dostepnosc": "Dostępny"
+    "dostepnosc": "Niedostępny"
   },
   "oksymel": {
     "nazwa": "Oksymel",
@@ -281,7 +272,7 @@ window.PRODUCTS = {
     "zastosowanie": "Piołun jest tradycyjnie stosowany jako wsparcie apetytu, trawienia oraz pracy przewodu pokarmowego. Ze względu na naturalnie gorzki smak bywa wykorzystywany przy uczuciu ciężkości po posiłkach i łagodnych dolegliwościach trawiennych.",
     "dodatkowe": "Opakowanie 50 g. Przechowywać w suchym i zacienionym miejscu. Produkt przeznaczony dla osób dorosłych. Piołun nie jest zalecany w ciąży i podczas karmienia piersią; nie powinien być stosowany m.in. przy niedrożności dróg żółciowych, zapaleniu dróg żółciowych ani chorobach wątroby.",
     "cena": "50 g – 12 zł",
-    "dostepnosc": "Dostępny"
+    "dostepnosc": "Niedostępny"
   },
   "herbatka-zdrowa-watroba": {
     "nazwa": "Herbatka Zdrowa Wątroba",
@@ -290,17 +281,7 @@ window.PRODUCTS = {
     "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody, parzyć pod przykryciem około 10–15 minut, następnie przecedzić.",
     "zastosowanie": "W tradycyjnym zielarstwie kwiat kocanki, rzepik, korzeń mniszka i ziele szanty stosowane są jako wsparcie prawidłowej pracy wątroby, dróg żółciowych oraz trawienia tłuszczów, a krwawnik z rumiankiem wspomagają codzienny komfort po obfitszych posiłkach.",
     "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–45 kubków naparu). Produkt naturalny, bez zbędnych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "80–90 g – 22 zł",
-    "dostepnosc": "Dostępny"
-  },
-  "herbatka-spokojne-jelita": {
-    "nazwa": "Herbatka Spokojne Jelita i Trawienie",
-    "opis": "Łagodna, harmonijna mieszanka pięciu ziół, kwiatów i korzeni przygotowywana ręcznie w małych partiach z myślą o lekkim brzuchu i komforcie po posiłkach.",
-    "sklad": "Liść mięty pieprzowej, koszyczek rumianku, owoc kopru włoskiego, korzeń prawoślazu, kwiat aksamitki.",
-    "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody i parzyć pod przykryciem około 10–15 minut, następnie przecedzić.",
-    "zastosowanie": "Mięta pieprzowa, rumianek, koper włoski i aksamitka są w tradycyjnym zielarstwie cenione jako wsparcie prawidłowego trawienia, pracy jelit oraz pomoc przy uczuciu pełności i wzdęciach, a korzeń prawoślazu działa łagodnie osłonowo na przewód pokarmowy.",
-    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–45 kubków naparu). Produkt naturalny, bez sztucznych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "80–90 g – 22 zł",
+    "cena": "80–90 g – 25 zł",
     "dostepnosc": "Dostępny"
   },
   "herbatka-dobry-sen": {
@@ -310,7 +291,7 @@ window.PRODUCTS = {
     "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody i parzyć pod przykryciem około 10–15 minut, najlepiej wieczorem przed snem.",
     "zastosowanie": "Melisa, rumianek, kwiat lipy i lawenda są tradycyjnie stosowane jako naturalne wsparcie wieczornego wyciszenia, odprężenia po intensywnym dniu oraz spokojnego snu — bez ciężkiego, gorzkiego posmaku.",
     "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–40 kubków naparu). Produkt naturalny, bez sztucznych aromatów. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "80–90 g – 20 zł",
+    "cena": "80–90 g – 25 zł",
     "dostepnosc": "Dostępny"
   },
   "herbatka-naturalne-oczyszczanie": {
@@ -320,47 +301,7 @@ window.PRODUCTS = {
     "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody, parzyć pod przykryciem około 10–15 minut, następnie przecedzić.",
     "zastosowanie": "Pokrzywa i korzeń mniszka lekarskiego są w tradycyjnym zielarstwie wykorzystywane jako wsparcie naturalnego oczyszczania organizmu, przemiany materii i gospodarki wodnej, a nagietek, krwawnik i mięta łagodnie wspomagają układ pokarmowy.",
     "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–45 kubków naparu). Produkt naturalny, bez zbędnych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "80–90 g – 22 zł",
+    "cena": "80–90 g – 25 zł",
     "dostepnosc": "Dostępny"
-  },
-  "herbatka-prawidlowy-cukier": {
-    "nazwa": "Herbatka Prawidłowy Cukier",
-    "opis": "Starannie dobrana kompozycja sześciu surowców zielarskich z nutą kory cynamonu, przygotowywana ręcznie w niewielkich partiach z udziałem ziela topinamburu.",
-    "sklad": "Liść morwy białej, ziele topinamburu, owocnia fasoli, korzeń mniszka lekarskiego, liść pokrzywy, kora cynamonu.",
-    "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody, parzyć pod przykryciem około 10–15 minut, następnie przecedzić. Najlepiej popijać w porze posiłków.",
-    "zastosowanie": "Liść morwy białej, owocnia fasoli, topinambur, korzeń mniszka oraz cynamon są w tradycyjnym zielarstwie cenione jako wsparcie prawidłowej gospodarki węglowodanowej i utrzymania równowagi poziomu cukru w ramach zbilansowanej diety.",
-    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–45 kubków naparu). Produkt naturalny, bez sztucznych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "80–90 g – 22 zł",
-    "dostepnosc": "Dostępny"
-  },
-  "herbata-aksamitka": {
-    "nazwa": "Herbata z aksamitki",
-    "opis": "Herbatka przygotowana z całych, suszonych kwiatów aksamitki, zbieranych i suszonych w niewielkich partiach z dbałością o zachowanie ich naturalnego koloru, aromatu i wyglądu. Napar ma charakterystyczny, lekko ziołowo-kwiatowy smak.",
-    "sklad": "100% całe suszone kwiaty aksamitki.",
-    "sposob": "Kilka całych suszonych kwiatów zalać gorącą wodą i pozostawić pod przykryciem na około 10–15 minut.",
-    "zastosowanie": "Aksamitka jest tradycyjnie stosowana jako wsparcie trawienia i pracy przewodu pokarmowego. W zielarstwie ceniona jest również ze względu na naturalnie występujące związki o właściwościach antyoksydacyjnych oraz tradycyjne zastosowanie wspierające komfort po posiłkach.",
-    "dodatkowe": "Opakowanie 40–50 g. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "40–50 g – 12 zł",
-    "dostepnosc": "Dostępny"
-  },
-  "herbata-melisa": {
-    "nazwa": "Herbata z melisy",
-    "opis": "Herbatka przygotowana z suszonych liści melisy, zbieranych i suszonych w niewielkich partiach z dbałością o zachowanie naturalnego aromatu. Napar ma delikatny, świeży i lekko cytrusowy smak.",
-    "sklad": "100% suszone liście melisy.",
-    "sposob": "1–2 łyżeczki suszu zalać gorącą wodą i pozostawić pod przykryciem na około 10–15 minut.",
-    "zastosowanie": "Melisa jest tradycyjnie stosowana jako wsparcie wyciszenia, odprężenia i spokojnego snu. Bywa również wykorzystywana jako łagodne wsparcie trawienia i komfortu przewodu pokarmowego.",
-    "dodatkowe": "Opakowanie 50 g. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "50 g – 12 zł",
-    "dostepnosc": "Dostępny"
-  },
-  "herbata-mieta-pieprzowa": {
-    "nazwa": "Herbata z mięty pieprzowej",
-    "opis": "Herbatka z suszonych liści mięty pieprzowej o intensywnym, świeżym aromacie i charakterystycznym chłodzącym smaku. Przygotowywana w niewielkich partiach.",
-    "sklad": "100% suszone liście mięty pieprzowej.",
-    "sposob": "1–2 łyżeczki suszu zalać gorącą wodą i pozostawić pod przykryciem na około 10–15 minut.",
-    "zastosowanie": "Mięta pieprzowa jest tradycyjnie stosowana jako wsparcie trawienia, szczególnie po posiłkach, przy uczuciu ciężkości i dyskomforcie przewodu pokarmowego. Napar ma również wyraźnie odświeżający charakter.",
-    "dodatkowe": "Opakowanie 50 g. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "50 g – 12 zł",
-    "dostepnosc": "Dostępny"
-  },
+  }
 };

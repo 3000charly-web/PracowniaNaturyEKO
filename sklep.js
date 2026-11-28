@@ -228,13 +228,24 @@
     document.addEventListener('keydown',e=>{if(e.key==='Escape' && collectionModal.classList.contains('open')) closeCollectionDetail()});
   }
 
-  // Przycisk koszyka w menu.
+  // Przycisk koszyka w menu + ikona koszyka widoczna na pasku mobilnym.
   document.querySelectorAll('.menu').forEach(menu=>{
     if(menu.querySelector('.cart-menu-button')) return;
     const btn=document.createElement('button');
     btn.type='button'; btn.className='cart-menu-button';
     btn.innerHTML='🛒 Koszyk <span class="cart-count" data-cart-count>0</span>';
     btn.addEventListener('click',openCart); menu.append(btn);
+  });
+  document.querySelectorAll('.nav').forEach(nav=>{
+    if(nav.querySelector('.cart-mobile-button')) return;
+    const toggle=nav.querySelector('.menu-toggle');
+    if(!toggle) return;
+    const btn=document.createElement('button');
+    btn.type='button'; btn.className='cart-menu-button cart-mobile-button';
+    btn.setAttribute('aria-label','Otwórz koszyk');
+    btn.innerHTML='🛒 <span class="cart-count" data-cart-count>0</span>';
+    btn.addEventListener('click',openCart);
+    toggle.before(btn);
   });
 
   // Panel koszyka + formularz zamówienia.
@@ -247,6 +258,7 @@
       <section class="checkout-panel active" data-checkout-panel="cart">
         <div class="cart-items" data-cart-items></div>
         <button type="button" class="cart-clear-button" data-clear-cart>Wyczyść koszyk</button>
+        <div class="cart-upsell" data-cart-upsell hidden></div>
         <div class="cart-summary">
           <label for="cart-shipping">Sposób dostawy</label>
           <select id="cart-shipping" data-cart-shipping></select>
@@ -366,6 +378,12 @@
     overlay.querySelectorAll('[data-step-dot]').forEach(d=>d.classList.toggle('active',d.dataset.stepDot===step));
   }
 
+  const TEA_UPSELL_KEYS=[
+    'herbata-przeziebienie-kaszel','herbatka-odpornosc-rozgrzanie',
+    'herbatka-zdrowa-watroba','herbatka-dobry-sen',
+    'herbatka-naturalne-oczyszczanie'
+  ];
+
   function renderCart(){
     const cart=getCart();
     const count=cart.reduce((n,x)=>n+x.qty,0);
@@ -377,6 +395,30 @@
       list.querySelectorAll('[data-minus]').forEach(btn=>btn.addEventListener('click',()=>changeQty(Number(btn.dataset.minus),-1)));
       list.querySelectorAll('[data-plus]').forEach(btn=>btn.addEventListener('click',()=>changeQty(Number(btn.dataset.plus),1)));
       list.querySelectorAll('[data-remove]').forEach(btn=>btn.addEventListener('click',()=>removeItem(Number(btn.dataset.remove))));
+    }
+    const upsellBox=overlay.querySelector('[data-cart-upsell]');
+    if(upsellBox){
+      const hasTea=cart.some(x=>TEA_UPSELL_KEYS.includes(x.key));
+      const teas=TEA_UPSELL_KEYS.map(k=>({key:k,item:products[k]})).filter(x=>x.item&&isAvailable(x.item));
+      if(cart.length&&!hasTea&&teas.length){
+        upsellBox.hidden=false;
+        upsellBox.innerHTML=`
+          <div class="cart-upsell-head">
+            <strong>Dorzuć herbatkę do tej samej paczki</strong>
+            <small>0 zł dopłaty do wysyłki — mieszanki 80–90 g (25 zł)</small>
+          </div>
+          <div class="cart-upsell-list">
+            ${teas.map(({key,item})=>`
+              <div class="cart-upsell-item">
+                <span>${esc(item.nazwa)}</span>
+                <button type="button" class="cart-upsell-add" data-upsell-add="${esc(key)}">+ 25 zł</button>
+              </div>`).join('')}
+          </div>`;
+        upsellBox.querySelectorAll('[data-upsell-add]').forEach(btn=>btn.addEventListener('click',()=>addProduct(btn.dataset.upsellAdd,1)));
+      }else{
+        upsellBox.hidden=true;
+        upsellBox.innerHTML='';
+      }
     }
     syncShipping(cart);
     const subtotal=cart.reduce((sum,x)=>sum+x.price*x.qty,0), ship=shippingCost();

@@ -1,0 +1,8 @@
+v3.51 (28.11.2026) — Herbatki po 25 zł, dosprzedaż w koszyku i poprawki UX/UI:
+- Herbatki: zostaje 5 autorskich mieszanek po 25 zł (80–90 g); usunięto Zestaw herbatek 5 szt., Spokojne Jelita, Prawidłowy Cukier oraz 3 pojedyncze zioła (aksamitka, melisa, mięta); zaktualizowano herbatki.html, index.html, sitemap.xml i przekierowanie zestaw-herbatek.html.
+- Zioła i kompozycje: 4 pojedyncze susze (topinambur, mniszek, rumianek, piołun) przełączone na "Niedostępny" (na stronie i w Workerze v2.22).
+- wysylka.js & Worker v2.22: SMALL_PARCEL_KEYS / smallKeys zaktualizowane wyłącznie do 5 aktywnych mieszanek (bez zestawu i bez darmowej wysyłki na herbatki).
+- Koszyk (sklep.js + styles.css): boks dosprzedaży "Dorzuć herbatkę do tej samej paczki (0 zł dopłaty do wysyłki)", widoczna ikona koszyka z licznikiem na górnym pasku mobilnym, poprawione kolory przycisków cofania ("← Koszyk", "← Popraw dane").
+- Zakwas Bołotowa (zakwas-bolotowa.html): opis zwinięty na start, żeby przycisk "Dodaj do koszyka" był od razu widoczny na telefonie.
+- Kontakt i karty produktów (styles.css): poprawiony kontrast przycisku "Napisz wiadomość", nieprzezroczyste tło modala kontaktu, brak ucinania "Dodaj do kosz" na ekranach <= 1180 px.
+- Hero (index.html + styles.css): hero-premium.png przekonwertowane do hero-premium.webp (~82 KB) oraz poprawione kadrowanie na komputerze i telefonie.

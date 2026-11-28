@@ -22,7 +22,7 @@ window.PRODUCTS = {
   "zestaw-herbatek": {
     "nazwa": "Zestaw herbatek – 5 sztuk",
     "opis": "Zestaw pięciu naszych herbatek ziołowych w jednej paczce: herbata na przeziębienie i kaszel, herbatka Zdrowa Wątroba, herbata z aksamitki, herbata z melisy i herbata z mięty pieprzowej.",
-    "sklad": "Herbata na przeziębienie i kaszel (80 g), Herbatka Zdrowa Wątroba (100 g), herbata z aksamitki (40–50 g), herbata z melisy (50 g), herbata z mięty pieprzowej (50 g).",
+    "sklad": "Herbata na przeziębienie i kaszel (80–90 g), Herbatka Zdrowa Wątroba (80–90 g), herbata z aksamitki (40–50 g), herbata z melisy (50 g), herbata z mięty pieprzowej (50 g).",
     "zastosowanie": "Produkt spożywczy.",
     "dodatkowe": "Pięć opakowań w jednej paczce. Osobno kosztowałyby razem 78 zł. Przechowywać w suchym i zacienionym miejscu, w szczelnym opakowaniu.",
     "cena": "70 zł / zestaw",
@@ -30,12 +30,22 @@ window.PRODUCTS = {
   },
   "herbata-przeziebienie-kaszel": {
     "nazwa": "Herbata na przeziębienie i kaszel",
-    "opis": "Kompozycja siedmiu surowców zielarskich.",
+    "opis": "Autorska, ręcznie komponowana mieszanka siedmiu tradycyjnych surowców zielarskich o ciepłym, ziołowo-kwiatowym aromacie, przygotowywana w niewielkich partiach na sezon jesienno-zimowy i okresy osłabienia.",
     "sklad": "Pędy sosny, tymianek, korzeń lukrecji, grindelia, miodunka, kwiat lipy i kwiat malwy.",
-    "sposob": "Aby zrobić napar, wsyp łyżeczkę ziół lub herbaty do kubka, zalej gorącą wodą i przykryj spodeczkiem na 10 do 15 minut.",
-    "zastosowanie": "Mieszanka ziołowa przeznaczona do przygotowania naparu.",
-    "dodatkowe": "Przechowywać w suchym miejscu. Opakowanie 80 g.",
-    "cena": "80 g – 20 zł",
+    "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody i parzyć pod przykryciem przez 10–15 minut, następnie przecedzić.",
+    "zastosowanie": "W tradycyjnym zielarstwie pędy sosny, tymianek, miodunka i grindelia są cenione jako wsparcie dróg oddechowych, gardła oraz naturalnego odkrztuszania, natomiast kwiat malwy, lipy i korzeń lukrecji łagodnie powlekają gardło i przynoszą ulgę w chłodniejsze dni.",
+    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–40 kubków naparu). Produkt naturalny, bez sztucznych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
+    "cena": "80–90 g – 20 zł",
+    "dostepnosc": "Dostępny"
+  },
+  "herbatka-odpornosc-rozgrzanie": {
+    "nazwa": "Herbatka Odporność i Rozgrzanie",
+    "opis": "Aromatyczna, rozgrzewająca kompozycja owocowo-kwiatowa z dodatkiem korzennych przypraw, komponowana ręcznie w małych partiach do codziennego picia w chłodniejsze dni.",
+    "sklad": "Owoc dzikiej róży, kwiat czarnego bzu, kwiat lipy, kłącze imbiru, goździki, kwiat czarnej malwy.",
+    "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody i parzyć pod przykryciem około 10–15 minut, następnie przecedzić.",
+    "zastosowanie": "Tradycyjna mieszanka wspierająca naturalną odporność i rozgrzanie organizmu w okresie jesienno-zimowym. Dzika róża, czarny bez i kwiat lipy od pokoleń stosowane są w domowej profilaktyce chłodnych miesięcy, a imbir z goździkami nadają naparowi przyjemny, korzenny charakter.",
+    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–40 kubków naparu). Produkt naturalny, bez sztucznych aromatów. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
+    "cena": "80–90 g – 20 zł",
     "dostepnosc": "Dostępny"
   },
   "enzymy-bolotowa": {
@@ -275,12 +285,52 @@ window.PRODUCTS = {
   },
   "herbatka-zdrowa-watroba": {
     "nazwa": "Herbatka Zdrowa Wątroba",
-    "opis": "Naturalna mieszanka ziołowa o tradycyjnym, ziołowym składzie, przygotowana z myślą o codziennym wsparciu organizmu.",
+    "opis": "Wieloskładnikowa mieszanka sześciu tradycyjnych ziół i korzeni o wyrazistym, klasycznym charakterze zielarskim, przygotowywana ręcznie w niewielkich partiach.",
     "sklad": "Kocanka, ziele rzepiku, ziele krwawnika, korzeń mniszka, kwiat rumianku, ziele szanty.",
     "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody, parzyć pod przykryciem około 10–15 minut, następnie przecedzić.",
-    "zastosowanie": "Mieszanka ziołowa przeznaczona do przygotowania naparu.",
-    "dodatkowe": "Opakowanie 100 g. Produkt naturalny, bez zbędnych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
-    "cena": "22 zł / opakowanie",
+    "zastosowanie": "W tradycyjnym zielarstwie kwiat kocanki, rzepik, korzeń mniszka i ziele szanty stosowane są jako wsparcie prawidłowej pracy wątroby, dróg żółciowych oraz trawienia tłuszczów, a krwawnik z rumiankiem wspomagają codzienny komfort po obfitszych posiłkach.",
+    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–45 kubków naparu). Produkt naturalny, bez zbędnych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
+    "cena": "80–90 g – 22 zł",
+    "dostepnosc": "Dostępny"
+  },
+  "herbatka-spokojne-jelita": {
+    "nazwa": "Herbatka Spokojne Jelita i Trawienie",
+    "opis": "Łagodna, harmonijna mieszanka pięciu ziół, kwiatów i korzeni przygotowywana ręcznie w małych partiach z myślą o lekkim brzuchu i komforcie po posiłkach.",
+    "sklad": "Liść mięty pieprzowej, koszyczek rumianku, owoc kopru włoskiego, korzeń prawoślazu, kwiat aksamitki.",
+    "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody i parzyć pod przykryciem około 10–15 minut, następnie przecedzić.",
+    "zastosowanie": "Mięta pieprzowa, rumianek, koper włoski i aksamitka są w tradycyjnym zielarstwie cenione jako wsparcie prawidłowego trawienia, pracy jelit oraz pomoc przy uczuciu pełności i wzdęciach, a korzeń prawoślazu działa łagodnie osłonowo na przewód pokarmowy.",
+    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–45 kubków naparu). Produkt naturalny, bez sztucznych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
+    "cena": "80–90 g – 22 zł",
+    "dostepnosc": "Dostępny"
+  },
+  "herbatka-dobry-sen": {
+    "nazwa": "Herbatka Dobry Sen i Wyciszenie",
+    "opis": "Delikatna, wieczorna kompozycja liści i kwiatów o przyjemnym, cytrusowo-kwiatowym aromacie z nutą lawendy, komponowana ręcznie w małych partiach.",
+    "sklad": "Liść melisy, koszyczek rumianku, kwiat lipy, kwiat lawendy.",
+    "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody i parzyć pod przykryciem około 10–15 minut, najlepiej wieczorem przed snem.",
+    "zastosowanie": "Melisa, rumianek, kwiat lipy i lawenda są tradycyjnie stosowane jako naturalne wsparcie wieczornego wyciszenia, odprężenia po intensywnym dniu oraz spokojnego snu — bez ciężkiego, gorzkiego posmaku.",
+    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–40 kubków naparu). Produkt naturalny, bez sztucznych aromatów. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
+    "cena": "80–90 g – 20 zł",
+    "dostepnosc": "Dostępny"
+  },
+  "herbatka-naturalne-oczyszczanie": {
+    "nazwa": "Herbatka Naturalne Oczyszczanie",
+    "opis": "Codzienna mieszanka ziół, korzeni i płatków nagietka o świeżym, rześkim smaku, przygotowywana ręcznie w niewielkich partiach.",
+    "sklad": "Liść pokrzywy, korzeń mniszka lekarskiego, ziele krwawnika, kwiat nagietka, liść mięty pieprzowej.",
+    "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody, parzyć pod przykryciem około 10–15 minut, następnie przecedzić.",
+    "zastosowanie": "Pokrzywa i korzeń mniszka lekarskiego są w tradycyjnym zielarstwie wykorzystywane jako wsparcie naturalnego oczyszczania organizmu, przemiany materii i gospodarki wodnej, a nagietek, krwawnik i mięta łagodnie wspomagają układ pokarmowy.",
+    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–45 kubków naparu). Produkt naturalny, bez zbędnych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
+    "cena": "80–90 g – 22 zł",
+    "dostepnosc": "Dostępny"
+  },
+  "herbatka-prawidlowy-cukier": {
+    "nazwa": "Herbatka Prawidłowy Cukier",
+    "opis": "Starannie dobrana kompozycja sześciu surowców zielarskich z nutą kory cynamonu, przygotowywana ręcznie w niewielkich partiach z udziałem ziela topinamburu.",
+    "sklad": "Liść morwy białej, ziele topinamburu, owocnia fasoli, korzeń mniszka lekarskiego, liść pokrzywy, kora cynamonu.",
+    "sposob": "1–2 łyżeczki mieszanki zalać szklanką gorącej wody, parzyć pod przykryciem około 10–15 minut, następnie przecedzić. Najlepiej popijać w porze posiłków.",
+    "zastosowanie": "Liść morwy białej, owocnia fasoli, topinambur, korzeń mniszka oraz cynamon są w tradycyjnym zielarstwie cenione jako wsparcie prawidłowej gospodarki węglowodanowej i utrzymania równowagi poziomu cukru w ramach zbilansowanej diety.",
+    "dodatkowe": "Opakowanie 80–90 g (wystarcza na ok. 35–45 kubków naparu). Produkt naturalny, bez sztucznych dodatków. Przechowywać w suchym i zacienionym miejscu, w szczelnie zamkniętym opakowaniu.",
+    "cena": "80–90 g – 22 zł",
     "dostepnosc": "Dostępny"
   },
   "herbata-aksamitka": {

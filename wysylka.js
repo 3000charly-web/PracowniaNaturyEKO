@@ -12,7 +12,10 @@ window.SHIPPING = [
 window.SHIPPING_RULES = {
   // Produkty mieszczące się w małej paczce (gabaryt A)
   smallKeys: [
-    "herbata-przeziebienie-kaszel", "herbatka-zdrowa-watroba", "herbata-aksamitka",
+    "herbata-przeziebienie-kaszel", "herbatka-odpornosc-rozgrzanie",
+    "herbatka-zdrowa-watroba", "herbatka-spokojne-jelita",
+    "herbatka-dobry-sen", "herbatka-naturalne-oczyszczanie",
+    "herbatka-prawidlowy-cukier", "herbata-aksamitka",
     "herbata-melisa", "herbata-mieta-pieprzowa", "suszony-rumianek",
     "ziele-mniszka", "ziele-piolunu", "zestaw-herbatek"
   ],

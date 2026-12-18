@@ -3,8 +3,49 @@
   const CART_KEY='pracownia_natury_cart_v1';
   const PENDING_KEY='pracownia_natury_pending_stripe_v1';
 
+  const SOURCE_KEY='pracownia_natury_source_v1';
+
   const getCart=()=>{try{return JSON.parse(localStorage.getItem(CART_KEY)||'[]')}catch{return []}};
   const getPending=()=>{try{return JSON.parse(localStorage.getItem(PENDING_KEY)||'null')}catch{return null}};
+
+  /* ---------- Źródło wejścia (tylko krótka etykieta, np. „Facebook”; bez danych osobowych) ----------
+     Zapamiętywana tylko na czas wizyty (sessionStorage) i dopisywana do zamówienia w Stripe. */
+  function detectSource(){
+    try{
+      const p=new URLSearchParams(window.location.search);
+      const utmSource=(p.get('utm_source')||'').trim();
+      if(utmSource){
+        const label=[utmSource,(p.get('utm_medium')||'').trim(),(p.get('utm_campaign')||'').trim()].filter(Boolean).join(' / ');
+        return {label:label.slice(0,100),explicit:true};
+      }
+      if(p.get('gclid')||p.get('gbraid')||p.get('wbraid')) return {label:'Google (reklama)',explicit:true};
+      if(p.get('fbclid')) return {label:'Facebook',explicit:true};
+      let host='';
+      try{host=new URL(document.referrer).hostname.replace(/^www\./,'')}catch{}
+      const own=window.location.hostname.replace(/^www\./,'');
+      if(host && host!==own){
+        if(/(^|\.)(facebook|instagram|fb)\.com$/.test(host)) return {label:'Facebook',explicit:false};
+        if(/(^|\.)google\./.test(host)) return {label:'Google (wyniki)',explicit:false};
+        return {label:('Inne: '+host).slice(0,100),explicit:false};
+      }
+    }catch{}
+    return null;
+  }
+
+  function rememberSource(){
+    try{
+      // Powrót ze Stripe (płatność udana/anulowana) nie jest nowym źródłem wejścia.
+      if(new URLSearchParams(window.location.search).get('payment')) return;
+      const found=detectSource();
+      if(!found) return;
+      // Pierwsze źródło w wizycie zostaje, chyba że nowe wejście ma wyraźny znacznik z reklamy/linku.
+      if(!sessionStorage.getItem(SOURCE_KEY) || found.explicit) sessionStorage.setItem(SOURCE_KEY,found.label);
+    }catch{}
+  }
+
+  function getSource(){
+    try{return sessionStorage.getItem(SOURCE_KEY)||'Bezpośrednio'}catch{return 'Bezpośrednio'}
+  }
 
   function formDataObject(){
     const form=document.querySelector('[data-checkout-form]');
@@ -74,7 +115,8 @@
           city:c.city||'',
           paczkomat:c.paczkomat||'',
           shipping:ship.nazwa,
-          notes:c.notes||''
+          notes:c.notes||'',
+          source:getSource()
         })
       });
 
@@ -163,6 +205,7 @@
   }
 
   function install(){
+    rememberSource();
     updatePaymentUi();
 
     const goDetails=document.querySelector('[data-go-details]');
